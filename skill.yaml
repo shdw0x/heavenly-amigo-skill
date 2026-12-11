@@ -1,0 +1,5 @@
+name: "amigo-video-quiz"
+title: "AMIGO Video and Quiz"
+description: "Does all the boring work of the Amigo Online Learning Portal — works through every slow course video and the 2-question quiz after each one, skipping all marked work."
+category: "Work and knowledge"
+include_in_prompt: false
